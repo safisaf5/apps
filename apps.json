@@ -89,23 +89,23 @@
       "screenshotURLs": []
     },
     {
-      "name": "Liwan",
+      "name": "SwissUmma",
       "bundleIdentifier": "ch.toitcommun.demo",
       "developerName": "Safwan Abdirahman",
       "subtitle": "Les associations musulmanes de Suisse",
       "localizedDescription": "Annuaire, agenda, groupes et entraide des organisations musulmanes de Suisse. Démonstration, données inventées, aucune organisation n'a encore donné son accord.",
-      "iconURL": "https://safisaf5.github.io/apps/icones/liwan.png",
-      "tintColor": "#2F5D50",
+      "iconURL": "https://safisaf5.github.io/apps/icones/swissumma.png",
+      "tintColor": "#113F8F",
       "category": "social",
       "screenshots": [],
       "versions": [
         {
-          "version": "0.1.1",
+          "version": "0.1.2",
           "buildVersion": "1",
-          "date": "2026-12-26T15:56:28Z",
-          "localizedDescription": "Nouveau nom (avant : Toit commun), nouvelle icône, barre du bas corrigée en arabe.",
-          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/liwan-0.1.1-1.ipa",
-          "size": 11789815,
+          "date": "2026-12-26T17:00:35Z",
+          "localizedDescription": "Nouveau nom (avant : Liwan) et nouvelle icône : 26 points réunis, un par canton. L'app remplace la version déjà installée.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/swissumma-0.1.2-1.ipa",
+          "size": 11876522,
           "minOSVersion": "16.4"
         }
       ],
@@ -113,11 +113,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.1",
-      "versionDate": "2026-12-26T15:56:28Z",
-      "versionDescription": "Nouveau nom (avant : Toit commun), nouvelle icône, barre du bas corrigée en arabe.",
-      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/liwan-0.1.1-1.ipa",
-      "size": 11789815,
+      "version": "0.1.2",
+      "versionDate": "2026-12-26T17:00:35Z",
+      "versionDescription": "Nouveau nom (avant : Liwan) et nouvelle icône : 26 points réunis, un par canton. L'app remplace la version déjà installée.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/swissumma-0.1.2-1.ipa",
+      "size": 11876522,
       "screenshotURLs": []
     },
     {
