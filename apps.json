@@ -198,7 +198,7 @@
       "bundleIdentifier": "ch.safwan.parlons",
       "developerName": "Safwan Abdirahman",
       "subtitle": "S'entraîner à l'oral de français",
-      "localizedDescription": "Un examinateur simulé parle, tu réponds à voix haute, puis tu reçois un retour. Prépare l'oral du test fide, sans lien avec le Secrétariat fide. Prototype.",
+      "localizedDescription": "Un examinateur simulé parle, tu réponds à voix haute, puis tu reçois un retour. Prépare l'oral du test fide, sans lien avec le Secrétariat fide. Prototype : les séances demandent un serveur, pas encore en ligne.",
       "iconURL": "https://safisaf5.github.io/apps/icones/parlons.png",
       "tintColor": "#2457A6",
       "category": "other",
@@ -207,10 +207,10 @@
         {
           "version": "0.1.0",
           "buildVersion": "1",
-          "date": "2026-12-26T16:07:53Z",
+          "date": "2026-12-26T18:11:21Z",
           "localizedDescription": "Version d'essai.",
           "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/parlons-0.1.0-1.ipa",
-          "size": 11264979,
+          "size": 11258936,
           "minOSVersion": "16.4"
         }
       ],
@@ -222,10 +222,148 @@
         }
       },
       "version": "0.1.0",
-      "versionDate": "2026-12-26T16:07:53Z",
+      "versionDate": "2026-12-26T18:11:21Z",
       "versionDescription": "Version d'essai.",
       "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/parlons-0.1.0-1.ipa",
-      "size": 11264979,
+      "size": 11258936,
+      "screenshotURLs": []
+    },
+    {
+      "name": "Iftiin",
+      "bundleIdentifier": "ch.safwan.iftiin",
+      "developerName": "Safwan Abdirahman",
+      "subtitle": "Du solaire payé depuis l'Europe",
+      "localizedDescription": "Un kit solaire chez une famille en Somalie, payé jour par jour depuis l'Europe. Démonstration, paiements simulés. La connexion demande un serveur, pas encore en ligne.",
+      "iconURL": "https://safisaf5.github.io/apps/icones/iftiin.png",
+      "tintColor": "#E2A21B",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T18:11:23Z",
+          "localizedDescription": "Version d'essai.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/iftiin-0.1.0-1.ipa",
+          "size": 13519756,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Iftiin utilise l'appareil photo pour scanner les QR des pièces et prendre les photos de l'installation.",
+          "NSPhotoLibraryUsageDescription": "Iftiin joint des photos de l'installation au rapport de l'agent."
+        }
+      },
+      "version": "0.1.0",
+      "versionDate": "2026-12-26T18:11:23Z",
+      "versionDescription": "Version d'essai.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/iftiin-0.1.0-1.ipa",
+      "size": 13519756,
+      "screenshotURLs": []
+    },
+    {
+      "name": "Aube",
+      "bundleIdentifier": "ch.safwan.aube",
+      "developerName": "Safwan Abdirahman",
+      "subtitle": "Ta voiture électrique rechargée la nuit",
+      "localizedDescription": "Un voiturier prend la voiture le soir, elle charge la nuit et revient avant l'heure choisie. Démonstration à Genève, données fictives. La connexion demande un serveur, pas encore en ligne.",
+      "iconURL": "https://safisaf5.github.io/apps/icones/aube.png",
+      "tintColor": "#F28C5B",
+      "category": "lifestyle",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T18:11:25Z",
+          "localizedDescription": "Version d'essai.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/aube-0.1.0-1.ipa",
+          "size": 12347139,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Le voiturier photographie la voiture à la prise en charge et au retour.",
+          "NSFaceIDUsageDescription": "Allow Aube to access your Face ID biometric data.",
+          "NSMicrophoneUsageDescription": "Allow Aube to access your microphone",
+          "NSPhotoLibraryUsageDescription": "Pour joindre une photo existante à un état des lieux ou à un incident."
+        }
+      },
+      "version": "0.1.0",
+      "versionDate": "2026-12-26T18:11:25Z",
+      "versionDescription": "Version d'essai.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/aube-0.1.0-1.ipa",
+      "size": 12347139,
+      "screenshotURLs": []
+    },
+    {
+      "name": "ProImpôt Atelier",
+      "bundleIdentifier": "ch.proimpot.atelier",
+      "developerName": "Safwan Abdirahman",
+      "subtitle": "L'outil de la fiduciaire",
+      "localizedDescription": "Reprend chaque dossier, contrôle la déclaration rubrique par rubrique et calcule l'impôt. Cette version ouvre seulement la démonstration, avec des dossiers fictifs.",
+      "iconURL": "https://safisaf5.github.io/apps/icones/atelier.png",
+      "tintColor": "#14233F",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T18:11:27Z",
+          "localizedDescription": "Version d'essai.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/atelier-0.1.0-1.ipa",
+          "size": 14168843,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Allow ProImpotAtelier to access your Face ID biometric data."
+        }
+      },
+      "version": "0.1.0",
+      "versionDate": "2026-12-26T18:11:27Z",
+      "versionDescription": "Version d'essai.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/atelier-0.1.0-1.ipa",
+      "size": 14168843,
+      "screenshotURLs": []
+    },
+    {
+      "name": "SomaMed Infirmerie",
+      "bundleIdentifier": "ch.safwan.somamed",
+      "developerName": "Safwan Abdirahman",
+      "subtitle": "L'écran de l'infirmière",
+      "localizedDescription": "L'infirmière relit les réponses préparées pour la ligne de premiers secours. Démonstrateur, ce n'est pas un dispositif médical. Il faut indiquer l'adresse d'un serveur dans les réglages.",
+      "iconURL": "https://safisaf5.github.io/apps/icones/somamed.png",
+      "tintColor": "#0E7C86",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T18:11:28Z",
+          "localizedDescription": "Version d'essai.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/somamed-1.0.0-1.ipa",
+          "size": 9481221,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-26T18:11:28Z",
+      "versionDescription": "Version d'essai.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/somamed-1.0.0-1.ipa",
+      "size": 9481221,
       "screenshotURLs": []
     }
   ],
