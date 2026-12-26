@@ -1,0 +1,233 @@
+{
+  "name": "Apps de Safwan",
+  "identifier": "ch.safwan.depot",
+  "subtitle": "Mes apps, en version d'essai",
+  "description": "Toutes les apps que je développe. La plupart sont des démonstrations avec des données inventées.",
+  "website": "https://safwan.ch",
+  "tintColor": "#14233F",
+  "iconURL": "https://safisaf5.github.io/apps/icones/salam.png",
+  "sourceURL": "https://safisaf5.github.io/apps/apps.json",
+  "featuredApps": [
+    "ch.safwan.salam",
+    "ch.gymapp.app",
+    "ch.toitcommun.demo",
+    "app.passcan",
+    "ch.corridor.app"
+  ],
+  "apps": [
+    {
+      "name": "Salam",
+      "bundleIdentifier": "ch.safwan.salam",
+      "developerName": "Safwan Abdirahman",
+      "subtitle": "Écoute ta récitation du Coran",
+      "localizedDescription": "Salam écoute ta récitation du Coran, en Hafs et en Warsh, et montre les mots à reprendre. Tout se passe sur le téléphone. Gratuit, sans publicité.",
+      "iconURL": "https://safisaf5.github.io/apps/icones/salam.png",
+      "tintColor": "#1F6F5C",
+      "category": "lifestyle",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.7",
+          "buildVersion": "10",
+          "date": "2026-12-25T02:31:18Z",
+          "localizedDescription": "Version d'essai.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/salam-1.2.7-10.ipa",
+          "size": 81054604,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Salam écoute ta récitation pour la corriger. Le son reste sur ton téléphone."
+        }
+      },
+      "version": "1.2.7",
+      "versionDate": "2026-12-25T02:31:18Z",
+      "versionDescription": "Version d'essai.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/salam-1.2.7-10.ipa",
+      "size": 81054604,
+      "screenshotURLs": []
+    },
+    {
+      "name": "gymapp",
+      "bundleIdentifier": "ch.gymapp.app",
+      "developerName": "Safwan Abdirahman",
+      "subtitle": "Coach de sport et de repas",
+      "localizedDescription": "Un questionnaire, puis des séances, des repas, des courses et un suivi des progrès. Prototype fait avec Chouaib, nom provisoire.",
+      "iconURL": "https://safisaf5.github.io/apps/icones/gymapp.png",
+      "tintColor": "#FF8A3D",
+      "category": "lifestyle",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T16:07:36Z",
+          "localizedDescription": "Version d'essai.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/gymapp-1.0.0-1.ipa",
+          "size": 20047681,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Pour scanner le code-barres de tes produits et photographier tes tickets de caisse.",
+          "NSFaceIDUsageDescription": "Allow gymapp to access your Face ID biometric data.",
+          "NSHealthShareUsageDescription": "Pour lire tes pas, ton sommeil, ton poids et tes calories actives et cocher tes missions automatiquement.",
+          "NSHealthUpdateUsageDescription": "Pour enregistrer tes séances et tes pesées dans Santé.",
+          "NSMicrophoneUsageDescription": "Allow gymapp to access your microphone",
+          "NSPhotoLibraryUsageDescription": "Pour choisir une photo de ticket ou une photo d’évolution."
+        }
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-26T16:07:36Z",
+      "versionDescription": "Version d'essai.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/gymapp-1.0.0-1.ipa",
+      "size": 20047681,
+      "screenshotURLs": []
+    },
+    {
+      "name": "Liwan",
+      "bundleIdentifier": "ch.toitcommun.demo",
+      "developerName": "Safwan Abdirahman",
+      "subtitle": "Les associations musulmanes de Suisse",
+      "localizedDescription": "Annuaire, agenda, groupes et entraide des organisations musulmanes de Suisse. Démonstration, données inventées, aucune organisation n'a encore donné son accord.",
+      "iconURL": "https://safisaf5.github.io/apps/icones/liwan.png",
+      "tintColor": "#2F5D50",
+      "category": "social",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.1",
+          "buildVersion": "1",
+          "date": "2026-12-26T15:56:28Z",
+          "localizedDescription": "Nouveau nom (avant : Toit commun), nouvelle icône, barre du bas corrigée en arabe.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/liwan-0.1.1-1.ipa",
+          "size": 11789815,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.1",
+      "versionDate": "2026-12-26T15:56:28Z",
+      "versionDescription": "Nouveau nom (avant : Toit commun), nouvelle icône, barre du bas corrigée en arabe.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/liwan-0.1.1-1.ipa",
+      "size": 11789815,
+      "screenshotURLs": []
+    },
+    {
+      "name": "PassScan",
+      "bundleIdentifier": "app.passcan",
+      "developerName": "Safwan Abdirahman",
+      "subtitle": "Lit une pièce d'identité hors ligne",
+      "localizedDescription": "Contrôle d'accès pour les événements : l'app lit la pièce d'identité sans internet et vérifie l'âge.",
+      "iconURL": "https://safisaf5.github.io/apps/icones/passscan.png",
+      "tintColor": "#1D3557",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "4",
+          "date": "2026-12-26T16:07:21Z",
+          "localizedDescription": "Version d'essai.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/passscan-1.3.0-4.ipa",
+          "size": 3278001,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "L'accès à la caméra est nécessaire pour scanner les zones MRZ des passeports et cartes d'identité.",
+          "NSLocalNetworkUsageDescription": "PassScan utilise le réseau local pour synchroniser les scans entre plusieurs appareils en temps réel.",
+          "NSPhotoLibraryUsageDescription": "L'accès à la photothèque est nécessaire pour importer des images à scanner."
+        }
+      },
+      "version": "1.3.0",
+      "versionDate": "2026-12-26T16:07:21Z",
+      "versionDescription": "Version d'essai.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/passscan-1.3.0-4.ipa",
+      "size": 3278001,
+      "screenshotURLs": []
+    },
+    {
+      "name": "SabaSend",
+      "bundleIdentifier": "ch.corridor.app",
+      "developerName": "Safwan Abdirahman",
+      "subtitle": "Envoyer de l'argent vers l'Afrique",
+      "localizedDescription": "Envoi d'argent de la Suisse vers l'Afrique, avec une vue client et une vue opérateur. Prototype, projet en pause.",
+      "iconURL": "https://safisaf5.github.io/apps/icones/sabasend.png",
+      "tintColor": "#0B6E4F",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T16:07:23Z",
+          "localizedDescription": "Version d'essai.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/sabasend-1.0.0-1.ipa",
+          "size": 21136197,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "SabaSend utilise l’appareil photo pour photographier ta pièce d’identité et faire un selfie.",
+          "NSFaceIDUsageDescription": "Allow SabaSend to access your Face ID biometric data.",
+          "NSMicrophoneUsageDescription": "Allow SabaSend to access your microphone",
+          "NSPhotoLibraryUsageDescription": "SabaSend accède à tes photos pour joindre ta pièce d’identité."
+        }
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-26T16:07:23Z",
+      "versionDescription": "Version d'essai.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/sabasend-1.0.0-1.ipa",
+      "size": 21136197,
+      "screenshotURLs": []
+    },
+    {
+      "name": "Parlons",
+      "bundleIdentifier": "ch.safwan.parlons",
+      "developerName": "Safwan Abdirahman",
+      "subtitle": "S'entraîner à l'oral de français",
+      "localizedDescription": "Un examinateur simulé parle, tu réponds à voix haute, puis tu reçois un retour. Prépare l'oral du test fide, sans lien avec le Secrétariat fide. Prototype.",
+      "iconURL": "https://safisaf5.github.io/apps/icones/parlons.png",
+      "tintColor": "#2457A6",
+      "category": "other",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T16:07:53Z",
+          "localizedDescription": "Version d'essai.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/parlons-0.1.0-1.ipa",
+          "size": 11264979,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Parlons utilise le micro pendant l'entraînement pour entendre vos réponses. Le son reste sur votre téléphone.",
+          "NSSpeechRecognitionUsageDescription": "Parlons transforme votre voix en texte sur votre téléphone pour préparer votre retour."
+        }
+      },
+      "version": "0.1.0",
+      "versionDate": "2026-12-26T16:07:53Z",
+      "versionDescription": "Version d'essai.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/parlons-0.1.0-1.ipa",
+      "size": 11264979,
+      "screenshotURLs": []
+    }
+  ],
+  "news": []
+}
