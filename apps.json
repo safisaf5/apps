@@ -194,38 +194,76 @@
       "screenshotURLs": []
     },
     {
-      "name": "Parlons",
-      "bundleIdentifier": "ch.safwan.parlons",
+      "name": "SwissDrive",
+      "bundleIdentifier": "ch.swissdrive.driver",
       "developerName": "Safwan Abdirahman",
-      "subtitle": "S'entraîner à l'oral de français",
-      "localizedDescription": "Un examinateur simulé parle, tu réponds à voix haute, puis tu reçois un retour. Prépare l'oral du test fide, sans lien avec le Secrétariat fide. Prototype : les séances demandent un serveur, pas encore en ligne.",
-      "iconURL": "https://safisaf5.github.io/apps/icones/parlons.png",
-      "tintColor": "#2457A6",
-      "category": "other",
+      "subtitle": "Pour les chauffeurs",
+      "localizedDescription": "App pour les chauffeurs professionnels en Suisse. Prototype.",
+      "iconURL": "https://safisaf5.github.io/apps/icones/swissdrive.png",
+      "tintColor": "#D6392B",
+      "category": "utilities",
       "screenshots": [],
       "versions": [
         {
-          "version": "0.1.0",
+          "version": "1.0.0",
           "buildVersion": "1",
-          "date": "2026-12-26T18:11:21Z",
+          "date": "2026-12-26T22:59:11Z",
           "localizedDescription": "Version d'essai.",
-          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/parlons-0.1.0-1.ipa",
-          "size": 11258936,
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/swissdrive-1.0.0-1.ipa",
+          "size": 15434267,
           "minOSVersion": "16.4"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
+          "NSCameraUsageDescription": "Pour photographier vos documents et l'état du véhicule.",
+          "NSFaceIDUsageDescription": "Allow SwissDrive to access your Face ID biometric data.",
+          "NSMicrophoneUsageDescription": "Allow SwissDrive to access your microphone",
+          "NSPhotoLibraryUsageDescription": "Pour envoyer la photo de vos documents (permis, casier, certificats)."
+        }
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-26T22:59:11Z",
+      "versionDescription": "Version d'essai.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/swissdrive-1.0.0-1.ipa",
+      "size": 15434267,
+      "screenshotURLs": []
+    },
+    {
+      "name": "Parlons",
+      "bundleIdentifier": "ch.safwan.parlons",
+      "developerName": "Safwan Abdirahman",
+      "subtitle": "S'entraîner à l'oral de français",
+      "localizedDescription": "Un examinateur simulé parle, tu réponds à voix haute, puis tu reçois un retour. Prépare l'oral du test fide, sans lien avec le Secrétariat fide. Prototype. Serveur à indiquer dans l'app.",
+      "iconURL": "https://safisaf5.github.io/apps/icones/parlons.png",
+      "tintColor": "#2457A6",
+      "category": "other",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.1",
+          "buildVersion": "1",
+          "date": "2026-12-26T23:27:37Z",
+          "localizedDescription": "Nouvel écran « Serveur » : l'adresse se règle dans l'app ou s'ouvre par un lien, et rien ne change sans ton accord.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/parlons-0.1.1-1.ipa",
+          "size": 11264299,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer.",
           "NSMicrophoneUsageDescription": "Parlons utilise le micro pendant l'entraînement pour entendre vos réponses. Le son reste sur votre téléphone.",
           "NSSpeechRecognitionUsageDescription": "Parlons transforme votre voix en texte sur votre téléphone pour préparer votre retour."
         }
       },
-      "version": "0.1.0",
-      "versionDate": "2026-12-26T18:11:21Z",
-      "versionDescription": "Version d'essai.",
-      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/parlons-0.1.0-1.ipa",
-      "size": 11258936,
+      "version": "0.1.1",
+      "versionDate": "2026-12-26T23:27:37Z",
+      "versionDescription": "Nouvel écran « Serveur » : l'adresse se règle dans l'app ou s'ouvre par un lien, et rien ne change sans ton accord.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/parlons-0.1.1-1.ipa",
+      "size": 11264299,
       "screenshotURLs": []
     },
     {
@@ -233,19 +271,19 @@
       "bundleIdentifier": "ch.safwan.iftiin",
       "developerName": "Safwan Abdirahman",
       "subtitle": "Du solaire payé depuis l'Europe",
-      "localizedDescription": "Un kit solaire chez une famille en Somalie, payé jour par jour depuis l'Europe. Démonstration, paiements simulés. La connexion demande un serveur, pas encore en ligne.",
+      "localizedDescription": "Un kit solaire chez une famille en Somalie, payé jour par jour depuis l'Europe. Démonstration, paiements simulés. Serveur à indiquer dans l'app.",
       "iconURL": "https://safisaf5.github.io/apps/icones/iftiin.png",
       "tintColor": "#E2A21B",
       "category": "utilities",
       "screenshots": [],
       "versions": [
         {
-          "version": "0.1.0",
+          "version": "0.1.1",
           "buildVersion": "1",
-          "date": "2026-12-26T18:11:23Z",
-          "localizedDescription": "Version d'essai.",
-          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/iftiin-0.1.0-1.ipa",
-          "size": 13519756,
+          "date": "2026-12-26T23:08:25Z",
+          "localizedDescription": "Nouvel écran « Serveur » : l'adresse se règle dans l'app ou s'ouvre par un lien, et rien ne change sans ton accord.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/iftiin-0.1.1-1.ipa",
+          "size": 13525272,
           "minOSVersion": "16.4"
         }
       ],
@@ -256,11 +294,11 @@
           "NSPhotoLibraryUsageDescription": "Iftiin joint des photos de l'installation au rapport de l'agent."
         }
       },
-      "version": "0.1.0",
-      "versionDate": "2026-12-26T18:11:23Z",
-      "versionDescription": "Version d'essai.",
-      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/iftiin-0.1.0-1.ipa",
-      "size": 13519756,
+      "version": "0.1.1",
+      "versionDate": "2026-12-26T23:08:25Z",
+      "versionDescription": "Nouvel écran « Serveur » : l'adresse se règle dans l'app ou s'ouvre par un lien, et rien ne change sans ton accord.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/iftiin-0.1.1-1.ipa",
+      "size": 13525272,
       "screenshotURLs": []
     },
     {
@@ -268,19 +306,19 @@
       "bundleIdentifier": "ch.safwan.aube",
       "developerName": "Safwan Abdirahman",
       "subtitle": "Ta voiture électrique rechargée la nuit",
-      "localizedDescription": "Un voiturier prend la voiture le soir, elle charge la nuit et revient avant l'heure choisie. Démonstration à Genève, données fictives. La connexion demande un serveur, pas encore en ligne.",
+      "localizedDescription": "Un voiturier prend la voiture le soir, elle charge la nuit et revient avant l'heure choisie. Démonstration à Genève, données fictives. Serveur à indiquer dans l'app.",
       "iconURL": "https://safisaf5.github.io/apps/icones/aube.png",
       "tintColor": "#F28C5B",
       "category": "lifestyle",
       "screenshots": [],
       "versions": [
         {
-          "version": "0.1.0",
+          "version": "0.1.1",
           "buildVersion": "1",
-          "date": "2026-12-26T18:11:25Z",
-          "localizedDescription": "Version d'essai.",
-          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/aube-0.1.0-1.ipa",
-          "size": 12347139,
+          "date": "2026-12-26T23:17:27Z",
+          "localizedDescription": "Nouvel écran « Serveur » : l'adresse se règle dans l'app ou s'ouvre par un lien, et rien ne change sans ton accord.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/aube-0.1.1-1.ipa",
+          "size": 12353500,
           "minOSVersion": "16.4"
         }
       ],
@@ -293,11 +331,11 @@
           "NSPhotoLibraryUsageDescription": "Pour joindre une photo existante à un état des lieux ou à un incident."
         }
       },
-      "version": "0.1.0",
-      "versionDate": "2026-12-26T18:11:25Z",
-      "versionDescription": "Version d'essai.",
-      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/aube-0.1.0-1.ipa",
-      "size": 12347139,
+      "version": "0.1.1",
+      "versionDate": "2026-12-26T23:17:27Z",
+      "versionDescription": "Nouvel écran « Serveur » : l'adresse se règle dans l'app ou s'ouvre par un lien, et rien ne change sans ton accord.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/aube-0.1.1-1.ipa",
+      "size": 12353500,
       "screenshotURLs": []
     },
     {
@@ -339,19 +377,19 @@
       "bundleIdentifier": "ch.safwan.somamed",
       "developerName": "Safwan Abdirahman",
       "subtitle": "L'écran de l'infirmière",
-      "localizedDescription": "L'infirmière relit les réponses préparées pour la ligne de premiers secours. Démonstrateur, ce n'est pas un dispositif médical. Il faut indiquer l'adresse d'un serveur dans les réglages.",
+      "localizedDescription": "L'infirmière relit les réponses préparées pour la ligne de premiers secours. Démonstrateur, ce n'est pas un dispositif médical. Serveur à indiquer dans l'app.",
       "iconURL": "https://safisaf5.github.io/apps/icones/somamed.png",
       "tintColor": "#0E7C86",
       "category": "utilities",
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0.0",
+          "version": "1.0.1",
           "buildVersion": "1",
-          "date": "2026-12-26T18:11:28Z",
-          "localizedDescription": "Version d'essai.",
-          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/somamed-1.0.0-1.ipa",
-          "size": 9481221,
+          "date": "2026-12-26T22:26:52Z",
+          "localizedDescription": "L'adresse du serveur se teste avant d'être enregistrée et peut s'ouvrir par un lien. Rien ne change sans ton accord.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/somamed-1.0.1-1.ipa",
+          "size": 9485559,
           "minOSVersion": "16.4"
         }
       ],
@@ -359,11 +397,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.0",
-      "versionDate": "2026-12-26T18:11:28Z",
-      "versionDescription": "Version d'essai.",
-      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/somamed-1.0.0-1.ipa",
-      "size": 9481221,
+      "version": "1.0.1",
+      "versionDate": "2026-12-26T22:26:52Z",
+      "versionDescription": "L'adresse du serveur se teste avant d'être enregistrée et peut s'ouvrir par un lien. Rien ne change sans ton accord.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/somamed-1.0.1-1.ipa",
+      "size": 9485559,
       "screenshotURLs": []
     }
   ],
