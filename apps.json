@@ -12,7 +12,7 @@
     "ch.gymapp.app",
     "ch.toitcommun.demo",
     "app.passcan",
-    "ch.corridor.app"
+    "ch.safwan.p2pdesk"
   ],
   "apps": [
     {
@@ -154,6 +154,38 @@
       "versionDescription": "Version d'essai.",
       "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/passscan-1.3.0-4.ipa",
       "size": 3278001,
+      "screenshotURLs": []
+    },
+    {
+      "name": "P2P Desk",
+      "bundleIdentifier": "ch.safwan.p2pdesk",
+      "developerName": "Safwan Abdirahman",
+      "subtitle": "Comparer les prix Binance P2P",
+      "localizedDescription": "Compare les prix des marchés Binance P2P, OKX, Revolut X, Kraken et Bitstamp, frais compris, et montre le trajet de l'argent étape par étape. Suivi de tes annonces et de tes ordres, achats et ventes ajoutés à la main, mode clair et sombre. Démarre en simulation. Les chiffres sont des estimations, pas un conseil financier.",
+      "iconURL": "https://safisaf5.github.io/apps/icones/p2pdesk.png",
+      "tintColor": "#2560F0",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "1",
+          "date": "2026-12-28T20:21:37Z",
+          "localizedDescription": "Version d'essai.",
+          "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/p2pdesk-0.2.0-1.ipa",
+          "size": 11240539,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.2.0",
+      "versionDate": "2026-12-28T20:21:37Z",
+      "versionDescription": "Version d'essai.",
+      "downloadURL": "https://github.com/safisaf5/apps/releases/download/fichiers/p2pdesk-0.2.0-1.ipa",
+      "size": 11240539,
       "screenshotURLs": []
     },
     {
